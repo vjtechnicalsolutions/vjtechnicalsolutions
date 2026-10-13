@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, MessageCircle } from "lucide-react";
 import { BrandMark } from "./Header";
 
 const SYSTEMS_LINKS = [
@@ -56,6 +56,11 @@ export default function Footer() {
               <li>
                 <a href="mailto:info.vjtechnicalsolutions@gmail.com" className="inline-flex items-center gap-2 text-white transition-colors hover:text-[#5bb7f5]">
                   <Mail className="h-3.5 w-3.5" /> info.vjtechnicalsolutions@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/917806993126" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-white transition-colors hover:text-[#25D366]">
+                  <MessageCircle className="h-3.5 w-3.5 text-[#25D366]" /> WhatsApp: +91 78069 93126
                 </a>
               </li>
               <li className="inline-flex items-center gap-2 text-[#b9cad8]">
