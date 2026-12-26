@@ -22,20 +22,19 @@ export default function Services() {
         <div className="absolute inset-0 bg-grid-light" />
         <div className="relative mx-auto max-w-7xl px-5 py-24 lg:px-8 lg:py-28">
           <FadeUp>
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#0876d1]">All Solutions</p>
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#0876d1]">Engineering Services</p>
             <h1 className="mt-4 max-w-3xl font-heading text-4xl font-extrabold leading-tight tracking-tight text-[#071c38] sm:text-5xl">
-              Integrated maritime &amp; satellite communication solutions.
+              Vessel attendance, SATCOM repair &amp; IT networking.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#61758b]">
-              Maritime technology across connectivity, IT, crew welfare and operational safety — installed
-              and supported by one field team.
+              We provide onboard engineering attendance, installation, troubleshooting, repair and maintenance for maritime communication systems, vessel networks, firewalls and CCTV.
             </p>
             <Link
               to="/quote"
               data-testid="services-hero-cta"
               className="group mt-8 inline-flex items-center gap-3 rounded-lg bg-[#0876d1] px-7 py-4 text-sm font-bold text-white transition-all hover:bg-[#0563b4]"
             >
-              Connect with a Specialist
+              Request Engineering Support
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </FadeUp>
@@ -115,10 +114,9 @@ export default function Services() {
           <FadeUp className="flex flex-col items-start gap-6 rounded-2xl border border-[#bfdbfe] bg-[#eaf4ff] p-8 sm:flex-row sm:items-center">
             <GitBranch className="h-10 w-10 shrink-0 text-[#0876d1]" />
             <div className="flex-1">
-              <h2 className="font-heading text-xl font-bold text-[#071c38]">Hybrid failover topology, standard on every install</h2>
+              <h2 className="font-heading text-xl font-bold text-[#071c38]">Network configuration, testing & fault restoration</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#334e68]">
-                LEO primary → VSAT secondary → L-band tertiary, bonded at the router with per-bearer health
-                probes. Session-persistent handoff in under 300 ms — the crew never sees a dropout.
+                Our engineers configure and troubleshoot vessel routers, firewalls and multi-WAN networks, test failover between available connections, and document the final network setup.
               </p>
             </div>
             <Link
@@ -126,7 +124,7 @@ export default function Services() {
               data-testid="services-cta-quote"
               className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#0876d1] px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#0563b4]"
             >
-              Design my network <ArrowRight className="h-4 w-4" />
+              Request Vessel Attendance <ArrowRight className="h-4 w-4" />
             </Link>
           </FadeUp>
         </div>
