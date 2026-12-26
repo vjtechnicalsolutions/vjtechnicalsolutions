@@ -20,7 +20,7 @@ export default function About() {
         <div className="absolute inset-0 bg-grid-light" />
         <div className="relative mx-auto max-w-7xl px-5 py-24 lg:px-8 lg:py-28">
           <FadeUp>
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#0876d1]">About the NOC</p>
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#0876d1]">About Our Engineering Team</p>
             <h1 className="mt-4 max-w-3xl font-heading text-4xl font-extrabold leading-tight tracking-tight text-[#071c38] sm:text-5xl">
               Marine engineers first. IT specialists second. Always on call.
             </h1>
@@ -41,12 +41,12 @@ export default function About() {
         <div>
           <SectionHeading
             eyebrow="Who We Are"
-            title="Hands-on installation & spares for connected operations."
-            copy="VJ Technical Solutions is a home-based field team from Coimbatore, Tamil Nadu, India: vessel attendance, installation, repair, maintenance and spare parts supply. Every job is done on board by our own engineers — with test reports and handover documentation."
+            title="Hands-on vessel attendance, networking and technical repair."
+            copy="VJ Technical Solutions is a Coimbatore-based technical services team focused on vessel attendance, maritime communication systems, IT networking, installation, troubleshooting, repair and maintenance. We support onboard systems through practical engineering work, testing and clear service documentation."
           />
           <FadeUp delay={0.15}>
             <ul className="mt-8 space-y-3.5">
-              {["Maritime SATCOM & vessel IT support", "Onboard installation and troubleshooting", "Port attendance and field engineering", "Marine equipment & spare parts supply"].map((t) => (
+              {["Maritime SATCOM installation and repair", "Vessel LAN/WAN, Wi-Fi and firewall support", "Port attendance and onboard field engineering", "CCTV installation, maintenance and troubleshooting"].map((t) => (
                 <li key={t} className="flex items-center gap-3 text-sm font-semibold text-[#102d52]">
                   <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#eaf4ff]">
                     <Check className="h-3.5 w-3.5 text-[#0876d1]" />
