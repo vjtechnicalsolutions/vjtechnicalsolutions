@@ -8,10 +8,34 @@ import { SYSTEMS, STATS, VJ_IMAGES } from "@/lib/site";
 export default function KineticHero() {
   const [activeId, setActiveId] = useState(SYSTEMS[0].id);
   const backgroundSlides = [
-    { src: VJ_IMAGES.hero, alt: "Commercial vessel at sea during dusk" },
-    { src: VJ_IMAGES.starlinkMounted, alt: "Maritime satellite communications installation" },
-    { src: VJ_IMAGES.engineer, alt: "Marine field engineer working onboard a vessel" },
-    { src: VJ_IMAGES.cctvVessel, alt: "Vessel technology and onboard systems" },
+    {
+      src: VJ_IMAGES.hero,
+      alt: "Commercial vessel at sea during dusk",
+      theme: "christmas",
+      label: "Christmas & New Year Special",
+      decoration: "🦌  🛷  🎅",
+    },
+    {
+      src: VJ_IMAGES.starlinkMounted,
+      alt: "Maritime satellite communications installation",
+      theme: "newyear",
+      label: "Welcome 2027 · New Year Special",
+      decoration: "✨  🎆  🎇  ✨",
+    },
+    {
+      src: VJ_IMAGES.engineer,
+      alt: "Marine field engineer working onboard a vessel",
+      theme: "engineering",
+      label: "Vessel Engineering Support",
+      decoration: "⚓  ✦  🌊",
+    },
+    {
+      src: VJ_IMAGES.cctvVessel,
+      alt: "Vessel technology and onboard systems",
+      theme: "systems",
+      label: "IT & Marine Systems Support",
+      decoration: "✦  ⚙  ✦",
+    },
   ];
   const [slideIndex, setSlideIndex] = useState(0);
   useEffect(() => {
@@ -41,11 +65,24 @@ export default function KineticHero() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#031427]/95 via-[#05192e]/78 to-[#05192e]/38" />
         <div className="absolute inset-0 bg-grid-dark" />
         <div
-          aria-hidden="true"
-          className="pointer-events-none absolute right-[7%] top-[8%] z-20 whitespace-nowrap text-3xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] sm:text-5xl"
-          style={{ animation: "sleigh-fly 18s linear infinite" }}
+          aria-live="polite"
+          className="pointer-events-none absolute right-[5%] top-[9%] z-20 max-w-[min(22rem,72vw)] rounded-2xl border border-white/25 bg-[#071c38]/60 px-4 py-3 text-center shadow-xl backdrop-blur-md sm:right-[7%] sm:top-[8%] sm:px-6 sm:py-4"
         >
-          🦌 🛷 🎅
+          <div
+            className="whitespace-nowrap text-3xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] sm:text-5xl"
+            style={{ animation: slideIndex === 0 ? "sleigh-fly 18s linear infinite" : "sleigh-bob 3s ease-in-out infinite" }}
+          >
+            {backgroundSlides[slideIndex].decoration}
+          </div>
+          <p className="mt-1 font-mono text-[9px] font-bold uppercase tracking-[0.15em] text-white sm:text-[10px]">
+            {backgroundSlides[slideIndex].label}
+          </p>
+          {(backgroundSlides[slideIndex].theme === "christmas" || backgroundSlides[slideIndex].theme === "newyear") && (
+            <div className="mt-2 rounded-lg border border-amber-300/50 bg-gradient-to-r from-[#68131d]/95 to-[#9b1b2a]/95 px-3 py-2">
+              <p className="font-heading text-xl font-extrabold text-amber-300 sm:text-2xl">10% OFF</p>
+              <p className="text-[9px] font-semibold text-white sm:text-[10px]">Eligible engineering service charges*</p>
+            </div>
+          )}
         </div>
         <div className="absolute bottom-7 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2.5">
           {backgroundSlides.map((slide, index) => (
