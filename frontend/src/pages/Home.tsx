@@ -14,13 +14,13 @@ const TICKS = [
   "Maritime SATCOM & vessel IT support",
   "Onboard installation and troubleshooting",
   "Port attendance and field engineering",
-  "Genuine spare parts delivered to your next port",
+  "Vessel network troubleshooting and repair",
 ];
 
 const STATS_BAND = [
   { v: "SATCOM", l: "Connectivity Installs" },
   { v: "VESSEL IT", l: "Network & IT Work" },
-  { v: "SPARES", l: "Genuine Parts Supply" },
+  { v: "NETWORKS", l: "IT & Firewall Support" },
   { v: "24/7", l: "Field Coordination" },
 ];
 
@@ -40,8 +40,8 @@ export default function Home() {
         <div>
           <SectionHeading
             eyebrow="About VJ Technical Solutions"
-            title="Hands-on installation & spares for connected operations."
-            copy="We focus on vessel attendance — installation, repair, maintenance and genuine spare parts — delivered on board by our own field engineers at 40+ ports."
+            title="Engineering support for vessels — attendance, networking & repair."
+            copy="Our focus is hands-on vessel attendance, maritime SATCOM installation and repair, vessel IT networking, firewall configuration, Wi-Fi troubleshooting and technical maintenance."
           />
           <FadeUp delay={0.15}>
             <ul className="mt-8 space-y-3.5">
@@ -106,7 +106,7 @@ export default function Home() {
               Let&apos;s keep your systems operational.
             </h2>
             <p className="mt-4 max-w-xl text-base text-[#c7d5e2]">
-              Vessel attendance, installation, repair, maintenance or a full connectivity refit — one email or one form away.
+              Need an engineer for vessel attendance, SATCOM repair, network troubleshooting or onboard installation? Send us the job details.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
