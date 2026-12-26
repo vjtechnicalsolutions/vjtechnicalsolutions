@@ -491,6 +491,6 @@ export const SYSTEM_OPTIONS = [
   "Vessel IT / Networking",
   "CCTV / Security",
   "Firewall / Cybersecurity",
-  "Vessel IT / Networking",
+  "Installation / Repair",
   "Other",
 ];
