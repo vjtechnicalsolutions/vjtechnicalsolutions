@@ -19,18 +19,18 @@ export default function Footer() {
           VJ TECHNICAL
         </p>
         <p className="mt-3 font-mono text-xs uppercase tracking-[0.3em] text-[#5bb7f5]">
-          Engineering zero-dropout maritime satellite arrays globally
+          Vessel Attendance · Networking · Installation · Repair
         </p>
 
         <div className="mt-14 grid gap-10 md:grid-cols-4">
           <div>
             <BrandMark dark />
             <p className="mt-5 text-sm leading-relaxed text-[#b9cad8]">
-              Maritime &amp; onshore technical services for connectivity, vessel IT, networking and field support.
+              Maritime and onshore engineering services focused on vessel attendance, SATCOM repair, IT networking, firewall support and CCTV maintenance.
             </p>
           </div>
           <div>
-            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-white">Solutions</h3>
+            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-white">Systems We Service</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#b9cad8]">
               {SYSTEMS_LINKS.map((s) => (
                 <li key={s.path}>
@@ -47,7 +47,6 @@ export default function Footer() {
                   <Link to="/services" className="transition-colors hover:text-[#5bb7f5]">{s}</Link>
                 </li>
               ))}
-              <li><Link to="/solutions/spares" className="transition-colors hover:text-[#5bb7f5]">Spare Parts Supply</Link></li>
             </ul>
           </div>
           <div>
