@@ -61,7 +61,7 @@ const MEGA: MegaCategory[] = [
     explore: "/services",
     links: [
       { name: "Marine CCTV & Security", path: "/solutions/cctv" },
-      { name: "Spare Parts Supply", path: "/solutions/spares" },
+      { name: "Marine System Repair", path: "/services" },
       { name: "Commissioning & Testing", path: "/services" },
       { name: "GMDSS Compliance", path: "/services" },
       { name: "Emergency Attendance", path: "/support" },
