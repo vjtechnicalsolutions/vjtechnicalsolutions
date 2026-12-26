@@ -12,9 +12,9 @@ export default function ServicesMatrix() {
   return (
     <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8 lg:py-32">
       <SectionHeading
-        eyebrow="Connectivity Systems"
-        title="Five bearers. One engineered network."
-        copy="Every vessel gets a designed mix of LEO, GEO VSAT and L-band safety services — installed, bonded and watched by our NOC."
+        eyebrow="SATCOM Systems We Service"
+        title="Installation, troubleshooting & maintenance for maritime SATCOM."
+        copy="Our field engineers support Starlink, OneWeb, KVH VSAT, Iridium Certus and FleetBroadband through onboard installation, configuration, fault diagnosis, repair and performance checks."
       />
 
       <FadeUp delay={0.1} className="mt-12">
