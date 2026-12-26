@@ -21,6 +21,13 @@ export default function KineticHero() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#031427]/95 via-[#05192e]/80 to-[#05192e]/40" />
         <div className="absolute inset-0 bg-grid-dark" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute right-[7%] top-[12%] z-10 whitespace-nowrap text-4xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.65)] sm:text-5xl"
+          style={{ animation: "sleigh-fly 18s linear infinite" }}
+        >
+          🦌 🛷 🎅
+        </div>
       </motion.div>
 
       <div className="relative mx-auto grid w-full max-w-7xl gap-14 px-5 py-24 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:px-8">
