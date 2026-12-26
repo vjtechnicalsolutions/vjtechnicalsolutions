@@ -29,7 +29,7 @@ export default function Home() {
     <>
             <section
         aria-label="Christmas and New Year special offer"
-        className="relative isolate overflow-hidden bg-gradient-to-r from-[#071c38] via-[#0b3155] to-[#07523f] px-5 py-10 sm:py-12"
+        className="relative isolate overflow-hidden bg-gradient-to-r from-[#071c38] via-[#0b3155] to-[#07523f] px-5 pb-8 pt-[112px] sm:pb-10 sm:pt-[124px]"
       >
         <div className="pointer-events-none absolute -right-12 -top-16 h-56 w-56 rounded-full border border-white/10" />
         <div className="pointer-events-none absolute -bottom-24 left-1/3 h-64 w-64 rounded-full border border-white/10" />
