@@ -1,12 +1,25 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion, useScroll, useTransform } from "motion/react";
-import { ArrowRight, Activity, Signal, ArrowUpDown, Star } from "lucide-react";
+import { ArrowRight, Activity, Signal, ArrowUpDown, Star, ChevronLeft, ChevronRight } from "lucide-react";
 import { MaskedLine } from "./Reveal";
 import { SYSTEMS, STATS, VJ_IMAGES } from "@/lib/site";
 
 export default function KineticHero() {
   const [activeId, setActiveId] = useState(SYSTEMS[0].id);
+  const backgroundSlides = [
+    { src: VJ_IMAGES.hero, alt: "Commercial vessel at sea during dusk" },
+    { src: VJ_IMAGES.starlinkMounted, alt: "Maritime satellite communications installation" },
+    { src: VJ_IMAGES.engineer, alt: "Marine field engineer working onboard a vessel" },
+    { src: VJ_IMAGES.cctvVessel, alt: "Vessel technology and onboard systems" },
+  ];
+  const [slideIndex, setSlideIndex] = useState(0);
+  useEffect(() => {
+    const timer = window.setInterval(() => setSlideIndex((current) => (current + 1) % backgroundSlides.length), 6500);
+    return () => window.clearInterval(timer);
+  }, []);
+  const showPreviousSlide = () => setSlideIndex((current) => (current - 1 + backgroundSlides.length) % backgroundSlides.length);
+  const showNextSlide = () => setSlideIndex((current) => (current + 1) % backgroundSlides.length);
   const active = SYSTEMS.find((s) => s.id === activeId) ?? SYSTEMS[0];
   const { scrollY } = useScroll();
   const bgY = useTransform(scrollY, [0, 700], [0, 140]);
@@ -14,20 +27,54 @@ export default function KineticHero() {
   return (
     <section className="relative flex min-h-screen items-center overflow-hidden bg-[#071c38] pt-[76px]">
       <motion.div style={{ y: bgY }} className="absolute inset-0 scale-110">
-        <img
-          src={VJ_IMAGES.hero}
-          alt="VJ Technical Solutions container vessel with satellite antenna at dusk"
-          className="h-full w-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#031427]/95 via-[#05192e]/80 to-[#05192e]/40" />
+        {backgroundSlides.map((slide, index) => (
+          <motion.img
+            key={slide.src}
+            src={slide.src}
+            alt={slide.alt}
+            initial={false}
+            animate={{ opacity: slideIndex === index ? 1 : 0, scale: slideIndex === index ? 1 : 1.045 }}
+            transition={{ opacity: { duration: 1.25, ease: "easeInOut" }, scale: { duration: 7, ease: "linear" } }}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        ))}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#031427]/95 via-[#05192e]/78 to-[#05192e]/38" />
         <div className="absolute inset-0 bg-grid-dark" />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-[8%] top-[10%] z-20 whitespace-nowrap rounded-full border border-white/20 bg-[#071c38]/35 px-4 py-2 text-4xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] backdrop-blur-sm sm:text-5xl"
-          style={{ animation: "sleigh-bob 3s ease-in-out infinite" }}
+          className="pointer-events-none absolute right-[7%] top-[8%] z-20 whitespace-nowrap text-3xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] sm:text-5xl"
+          style={{ animation: "sleigh-fly 18s linear infinite" }}
         >
           🦌 🛷 🎅
         </div>
+        <div className="absolute bottom-7 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2.5">
+          {backgroundSlides.map((slide, index) => (
+            <button
+              key={slide.src}
+              type="button"
+              aria-label={`Show background slide ${index + 1}`}
+              aria-pressed={slideIndex === index}
+              onClick={() => setSlideIndex(index)}
+              className={`h-2.5 rounded-full border border-white/80 transition-all ${slideIndex === index ? "w-8 bg-[#38bdf8]" : "w-2.5 bg-white/50 hover:bg-white"}`}
+            />
+          ))}
+        </div>
+        <button
+          type="button"
+          aria-label="Previous background image"
+          onClick={showPreviousSlide}
+          className="absolute left-4 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/50 bg-[#071c38]/45 text-white backdrop-blur-sm transition hover:bg-[#0876d1] sm:left-6"
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+        <button
+          type="button"
+          aria-label="Next background image"
+          onClick={showNextSlide}
+          className="absolute right-4 top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/50 bg-[#071c38]/45 text-white backdrop-blur-sm transition hover:bg-[#0876d1] sm:right-6"
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
       </motion.div>
 
       <div className="relative mx-auto grid w-full max-w-7xl gap-14 px-5 py-24 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:px-8">
