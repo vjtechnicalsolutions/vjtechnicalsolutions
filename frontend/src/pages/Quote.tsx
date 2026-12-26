@@ -19,10 +19,10 @@ export default function Quote() {
           <FadeUp>
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.25em] text-[#0876d1]">Vessel Attendance</p>
             <h1 className="mt-4 max-w-3xl font-heading text-4xl font-extrabold leading-tight tracking-tight text-[#071c38] sm:text-5xl">
-              Request technical support or a fleet quote.
+              Request vessel attendance or technical support.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#61758b]">
-              Share your vessel and job details — the requirement lands directly in our field coordination queue for review.
+              Share your vessel location and technical issue. Our team will review the requirement and coordinate the engineering support.
             </p>
           </FadeUp>
         </div>
