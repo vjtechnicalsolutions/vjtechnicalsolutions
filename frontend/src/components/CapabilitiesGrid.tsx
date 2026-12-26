@@ -1,4 +1,4 @@
-import { Wrench, Headset, Satellite, Network, Video, ShieldCheck, Radio, BadgeCheck, Star } from "lucide-react";
+import { Wrench, Headset, Satellite, Network, Video, ShieldCheck, BadgeCheck, Star } from "lucide-react";
 import { FadeUp, SectionHeading } from "./Reveal";
 import { VJ_IMAGES } from "@/lib/site";
 
@@ -46,11 +46,11 @@ const CAPABILITIES = [
     image: "https://static.prod-images.emergentagent.com/jobs/e1e3194f-4ae3-4d74-9184-a90288057005/images/810357e0a35111bd05d8ecf2236a5fb950404afd799539e0d5f744a61f976c4a.jpeg",
   },
   {
-    icon: Radio,
-    title: "Marine Equipment & Spares",
-    text: "Marine IT, networking and connectivity equipment — plus genuine spare parts delivered to your next port.",
-    rating: "5.0",
-    image: "https://images.unsplash.com/photo-1770471656503-cc6bb924a459?crop=entropy&cs=srgb&fm=jpg&q=85",
+    icon: Network,
+    title: "Network Troubleshooting",
+    text: "Onboard LAN/WAN fault-finding, router and switch diagnostics, Wi-Fi coverage checks and network restoration.",
+    rating: "4.9",
+    image: VJ_IMAGES.mikrotik,
   },
   {
     icon: BadgeCheck,
@@ -66,8 +66,8 @@ export default function CapabilitiesGrid() {
     <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8 lg:py-32">
       <SectionHeading
         eyebrow="Our Capabilities"
-        title="Vessel attendance, installation & repair — plus genuine spares"
-        copy="Our core work is hands-on: attending vessels, installing and repairing systems, and arranging genuine spare parts. Everything is delivered on board by our own field engineers."
+        title="Vessel attendance, networking, installation & repair"
+        copy="Our work is engineering-focused: onboard attendance, SATCOM and network troubleshooting, equipment installation, repair, maintenance, commissioning and documented handover."
       />
       <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {CAPABILITIES.map((c, i) => (
