@@ -23,8 +23,8 @@ export default function KineticHero() {
         <div className="absolute inset-0 bg-grid-dark" />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-[7%] top-[12%] z-10 whitespace-nowrap text-4xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.65)] sm:text-5xl"
-          style={{ animation: "sleigh-fly 18s linear infinite" }}
+          className="pointer-events-none absolute right-[8%] top-[10%] z-20 whitespace-nowrap rounded-full border border-white/20 bg-[#071c38]/35 px-4 py-2 text-4xl drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)] backdrop-blur-sm sm:text-5xl"
+          style={{ animation: "sleigh-bob 3s ease-in-out infinite" }}
         >
           🦌 🛷 🎅
         </div>
