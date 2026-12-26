@@ -27,8 +27,7 @@ const STATS_BAND = [
 export default function Home() {
   return (
     <>
-      <KineticHero />
-      <section
+            <section
         aria-label="Christmas and New Year special offer"
         className="relative isolate overflow-hidden bg-gradient-to-r from-[#071c38] via-[#0b3155] to-[#07523f] px-5 py-10 sm:py-12"
       >
@@ -64,6 +63,7 @@ export default function Home() {
           </Link>
         </div>
       </section>
+      <KineticHero />
       <EditorialRibbon />
       <PillarsStrip />
       <CapabilitiesGrid />
