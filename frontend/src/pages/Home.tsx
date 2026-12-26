@@ -28,6 +28,42 @@ export default function Home() {
   return (
     <>
       <KineticHero />
+      <section
+        aria-label="Christmas and New Year special offer"
+        className="relative isolate overflow-hidden bg-gradient-to-r from-[#071c38] via-[#0b3155] to-[#07523f] px-5 py-10 sm:py-12"
+      >
+        <div className="pointer-events-none absolute -right-12 -top-16 h-56 w-56 rounded-full border border-white/10" />
+        <div className="pointer-events-none absolute -bottom-24 left-1/3 h-64 w-64 rounded-full border border-white/10" />
+        <div className="relative mx-auto flex max-w-7xl flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
+          <div className="shrink-0 rounded-xl bg-white p-2 shadow-lg">
+            <img
+              src={`${import.meta.env.BASE_URL}assets/vj-new-logo.jpg`}
+              alt="VJ Technical Solutions logo"
+              className="h-20 w-20 object-contain"
+            />
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className="font-mono text-[10px] font-bold uppercase tracking-[0.24em] text-emerald-200">
+              Christmas &amp; New Year Special
+            </p>
+            <h2 className="mt-2 font-heading text-3xl font-extrabold text-white sm:text-4xl">
+              Celebrate with <span className="text-amber-300">10% OFF</span>
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-[#d6e5ee] sm:text-base">
+              Enjoy 10% off eligible engineering service charges for vessel attendance, SATCOM installation and repair, and vessel IT &amp; networking support.
+            </p>
+            <p className="mt-2 text-xs text-[#b7d1dc]">
+              Offer applies to eligible service charges only. Airtime, subscriptions and equipment are excluded. Terms apply.
+            </p>
+          </div>
+          <Link
+            to="/quote"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-amber-300 px-6 py-3.5 text-sm font-extrabold text-[#172b3b] transition-colors hover:bg-amber-200"
+          >
+            Request a Service <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
       <EditorialRibbon />
       <PillarsStrip />
       <CapabilitiesGrid />
