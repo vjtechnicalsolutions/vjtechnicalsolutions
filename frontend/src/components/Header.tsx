@@ -115,11 +115,11 @@ export default function Header() {
 
   return (
     <header
-      className="fixed inset-x-0 top-0 z-50 border-b border-[#e2ebf3] bg-white/90 shadow-[0_4px_18px_rgba(8,29,53,0.06)] backdrop-blur-xl"
+      className="relative z-50 border-b border-[#e2ebf3] bg-white/90 shadow-[0_4px_18px_rgba(8,29,53,0.06)] backdrop-blur-xl"
       onMouseLeave={() => setMegaOpen(false)}
     >
       <div className="mx-auto flex h-[96px] max-w-7xl items-center justify-between px-5 lg:px-8">
-        <Link to="/" data-testid="nav-brand-logo" aria-label="VJ Technical Solutions home">
+        <Link to="/" data-testid="nav-brand-logo" aria-label="VJ Technical Solutions home" onClick={() => { setMegaOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
           <BrandMark />
         </Link>
 
